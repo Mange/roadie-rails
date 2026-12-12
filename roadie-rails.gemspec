@@ -21,11 +21,11 @@ Gem::Specification.new do |spec|
 
   spec.files = %w[LICENSE.txt] + spec.extra_rdoc_files + Dir.glob("lib/**/*.rb")
 
-  spec.add_dependency "railties", ">= 5.1", "< 8.2"
+  spec.add_dependency "railties", ">= 8.0", "< 9.0"
   spec.add_dependency "roadie", "~> 5.0"
 
   spec.add_development_dependency "bundler", ">= 2.2"
-  spec.add_development_dependency "rails", ">= 5.1", "< 8.2"
+  spec.add_development_dependency "rails", ">= 8.0", "< 9.0"
   spec.add_development_dependency "rspec", "~> 3.10"
   spec.add_development_dependency "rspec-collection_matchers"
   spec.add_development_dependency "rspec-rails"

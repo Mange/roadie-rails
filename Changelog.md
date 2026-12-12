@@ -3,6 +3,8 @@
 [full changelog](https://github.com/Mange/roadie-rails/compare/v3.4.0...master)
 
 - Drop support for unsupported Rails versions (Rails < 8.0).
+- Drop support for Ruby <3.4.
+- Add support for Ruby 4.0 and 4.1.
 
 ### 3.4.0
 

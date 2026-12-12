@@ -10,15 +10,8 @@ describe "Integrations" do
   end
 
   rails_apps = [
-    RailsApp.new("Rails 5.1", "rails_51", max_ruby_version: "2.7"),
-    RailsApp.new("Rails 5.2", "rails_52", max_ruby_version: "2.7"),
-    RailsApp.new("Rails 6.0", "rails_60", max_ruby_version: "3.0"),
-    RailsApp.new("Rails 6.1", "rails_61", max_ruby_version: "3.0"),
-    RailsApp.new("Rails 7.0", "rails_70", min_ruby_version: "2.7"),
-    RailsApp.new("Rails 7.1 with sprockets", "rails_71", min_ruby_version: "2.7"),
-    RailsApp.new("Rails 7.1 with propshaft", "rails_71_with_propshaft", min_ruby_version: "2.7", asset_pipeline: :propshaft),
-    RailsApp.new("Rails 8.0 with propshaft", "rails_80_with_propshaft", min_ruby_version: "3.2", asset_pipeline: :propshaft),
-    RailsApp.new("Rails 8.1 with propshaft", "rails_81_with_propshaft", min_ruby_version: "3.2", asset_pipeline: :propshaft)
+    RailsApp.new("Rails 8.0 with propshaft", "rails_80_with_propshaft", min_ruby_version: "3.4", asset_pipeline: :propshaft),
+    RailsApp.new("Rails 8.1 with propshaft", "rails_81_with_propshaft", min_ruby_version: "3.4", asset_pipeline: :propshaft)
   ]
 
   shared_examples "generates valid email" do |message|

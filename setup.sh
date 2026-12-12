@@ -19,7 +19,8 @@ function update() {
 }
 
 function install() {
-  bundle install --quiet --path=.bundle && green "  OK"
+  bundle config --local path .bundle
+  bundle install --quiet && green "  OK"
 }
 
 root=$(dirname "$0")
